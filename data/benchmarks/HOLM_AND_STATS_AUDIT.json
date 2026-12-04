@@ -1,0 +1,433 @@
+{
+  "conditional_inference_scope": "All Table 10 workload-clustered 95% CIs and exact n=12 Wilcoxon tests are conditional on the fixed set of 3 IBM Heron r2 processors (ibm_fez, ibm_marrakesh, ibm_kingston; ICC_Q <= 0.027 vs ICC_W in [0.494, 0.818]).",
+  "created_utc": "2026-12-04T05:00:24.884733+00:00",
+  "experiment_id": "EXP-V52-TQE-CONTROL-HOLM-STATS-001",
+  "qpu_jobs_submitted": 0,
+  "sampler_v2_batch_ordering_audit": {
+    "phase_sensitive_fez_campaign": {
+      "batch_structure": "One batched SamplerV2 job on ibm_fez (36 frozen ISA circuits x 2,048 shots, 22 s QPU time).",
+      "ordering": "Fixed nested (workload, arm, basis) order: [lih_6q_slice_b, h2o_8q_slice_b, labs_10q_slice_b] x [CalFrame-V, CalFrame-R, TKET-GPS, Reset-EqCPU] x [X, Y, Z] (non-randomized)."
+    },
+    "z_basis_3qpu_campaign": {
+      "batch_structure": "One batched SamplerV2 job per QPU (60 frozen ISA circuits x 2,048 shots, ~51-53 s wall time, all 3 submitted in parallel within 5 s).",
+      "drift_direction_note": "Executing CalFrame-V last in each ~52 s batch would penalize rather than favor CalFrame-V under monotonic drift; drift-free calibrated Aer predicts the same arm hierarchy (r=0.9600).",
+      "indices_0_to_47": "Interleaved by workload in fixed 4-arm cycles: [CalFrame-R, Reset-EqCPU, TKET-GPS, Rustiq+LS] x 12 workloads (non-randomized).",
+      "indices_48_to_59": "Appended contiguous 12-circuit CalFrame-V [O] block across the 12 workloads (non-randomized)."
+    }
+  },
+  "table10_holm_bonferroni": {
+    "all_7_contrasts": [
+      "calframe_v_vs_tket_gps",
+      "calframe_r_vs_sr_eqcpu",
+      "calframe_v_vs_sr_eqcpu",
+      "calframe_v_vs_calframe_r",
+      "calframe_v_vs_rustiq_ls",
+      "calframe_r_vs_tket_gps",
+      "calframe_r_vs_rustiq_ls"
+    ],
+    "contrasts": {
+      "calframe_r_vs_rustiq_ls": {
+        "candidate_display": "CalFrame-R [S]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 2,
+        "exact_wilcoxon_p_raw": 0.000488,
+        "exact_wilcoxon_p_raw_full": 0.00048828125,
+        "holm_adjusted_p_all7": 0.003418,
+        "holm_adjusted_p_all7_full": 0.00341796875,
+        "holm_adjusted_p_primary2": null,
+        "holm_adjusted_p_primary2_full": null,
+        "icc_qpu": 0.026755,
+        "icc_workload": 0.493903,
+        "mean_abs_delta_fh": 0.215436,
+        "n12_losses": 0,
+        "n12_ties": 0,
+        "n12_wins": 12,
+        "ratio_of_pooled_means_pct": 59.7946,
+        "reference_display": "Rustiq+LS [S]",
+        "role": "exploratory_matched_S",
+        "workload_clustered_ci95_20k": [
+          0.16919,
+          0.258885
+        ]
+      },
+      "calframe_r_vs_sr_eqcpu": {
+        "candidate_display": "CalFrame-R [S]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 110,
+        "exact_wilcoxon_p_raw": 0.026855,
+        "exact_wilcoxon_p_raw_full": 0.02685546875,
+        "holm_adjusted_p_all7": 0.053711,
+        "holm_adjusted_p_all7_full": 0.0537109375,
+        "holm_adjusted_p_primary2": 0.026855,
+        "holm_adjusted_p_primary2_full": 0.02685546875,
+        "icc_qpu": 0.0,
+        "icc_workload": 0.787074,
+        "mean_abs_delta_fh": 0.062234,
+        "n12_losses": 2,
+        "n12_ties": 0,
+        "n12_wins": 10,
+        "ratio_of_pooled_means_pct": 12.1197,
+        "reference_display": "Reset-EqCPU [S]",
+        "role": "primary_matched_S",
+        "workload_clustered_ci95_20k": [
+          0.013523,
+          0.10835
+        ]
+      },
+      "calframe_r_vs_tket_gps": {
+        "candidate_display": "CalFrame-R [S]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 1234,
+        "exact_wilcoxon_p_raw": 0.30127,
+        "exact_wilcoxon_p_raw_full": 0.30126953125,
+        "holm_adjusted_p_all7": 0.30127,
+        "holm_adjusted_p_all7_full": 0.30126953125,
+        "holm_adjusted_p_primary2": null,
+        "holm_adjusted_p_primary2_full": null,
+        "icc_qpu": 0.0,
+        "icc_workload": 0.818426,
+        "mean_abs_delta_fh": 0.039996,
+        "n12_losses": 5,
+        "n12_ties": 0,
+        "n12_wins": 7,
+        "ratio_of_pooled_means_pct": 7.4657,
+        "reference_display": "TKET-GPS [O]",
+        "role": "exploratory_cross_contract",
+        "workload_clustered_ci95_20k": [
+          -0.02657,
+          0.107305
+        ]
+      },
+      "calframe_v_vs_calframe_r": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 10,
+        "exact_wilcoxon_p_raw": 0.002441,
+        "exact_wilcoxon_p_raw_full": 0.00244140625,
+        "holm_adjusted_p_all7": 0.007324,
+        "holm_adjusted_p_all7_full": 0.00732421875,
+        "holm_adjusted_p_primary2": null,
+        "holm_adjusted_p_primary2_full": null,
+        "icc_qpu": 0.017379,
+        "icc_workload": 0.803152,
+        "mean_abs_delta_fh": 0.082777,
+        "n12_losses": 2,
+        "n12_ties": 0,
+        "n12_wins": 10,
+        "ratio_of_pooled_means_pct": 14.3777,
+        "reference_display": "CalFrame-R [S]",
+        "role": "exploratory_mode_ablation",
+        "workload_clustered_ci95_20k": [
+          0.045082,
+          0.124892
+        ]
+      },
+      "calframe_v_vs_rustiq_ls": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 2,
+        "exact_wilcoxon_p_raw": 0.000488,
+        "exact_wilcoxon_p_raw_full": 0.00048828125,
+        "holm_adjusted_p_all7": 0.003418,
+        "holm_adjusted_p_all7_full": 0.00341796875,
+        "holm_adjusted_p_primary2": null,
+        "holm_adjusted_p_primary2_full": null,
+        "icc_qpu": 0.010368,
+        "icc_workload": 0.541106,
+        "mean_abs_delta_fh": 0.298213,
+        "n12_losses": 0,
+        "n12_ties": 0,
+        "n12_wins": 12,
+        "ratio_of_pooled_means_pct": 82.7694,
+        "reference_display": "Rustiq+LS [S]",
+        "role": "exploratory_cross_contract",
+        "workload_clustered_ci95_20k": [
+          0.245377,
+          0.350369
+        ]
+      },
+      "calframe_v_vs_sr_eqcpu": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 2,
+        "exact_wilcoxon_p_raw": 0.000488,
+        "exact_wilcoxon_p_raw_full": 0.00048828125,
+        "holm_adjusted_p_all7": 0.003418,
+        "holm_adjusted_p_all7_full": 0.00341796875,
+        "holm_adjusted_p_primary2": null,
+        "holm_adjusted_p_primary2_full": null,
+        "icc_qpu": 0.0,
+        "icc_workload": 0.810419,
+        "mean_abs_delta_fh": 0.145011,
+        "n12_losses": 0,
+        "n12_ties": 0,
+        "n12_wins": 12,
+        "ratio_of_pooled_means_pct": 28.2399,
+        "reference_display": "Reset-EqCPU [S]",
+        "role": "exploratory_cross_contract",
+        "workload_clustered_ci95_20k": [
+          0.094968,
+          0.19891
+        ]
+      },
+      "calframe_v_vs_tket_gps": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_wilcoxon_denominator": 4096,
+        "exact_wilcoxon_numerator": 6,
+        "exact_wilcoxon_p_raw": 0.001465,
+        "exact_wilcoxon_p_raw_full": 0.00146484375,
+        "holm_adjusted_p_all7": 0.005859,
+        "holm_adjusted_p_all7_full": 0.005859375,
+        "holm_adjusted_p_primary2": 0.00293,
+        "holm_adjusted_p_primary2_full": 0.0029296875,
+        "icc_qpu": 0.0,
+        "icc_workload": 0.79923,
+        "mean_abs_delta_fh": 0.122773,
+        "n12_losses": 1,
+        "n12_ties": 0,
+        "n12_wins": 11,
+        "ratio_of_pooled_means_pct": 22.9169,
+        "reference_display": "TKET-GPS [O]",
+        "role": "primary_matched_O",
+        "workload_clustered_ci95_20k": [
+          0.074679,
+          0.171623
+        ]
+      }
+    },
+    "primary_2_contrasts": [
+      "calframe_v_vs_tket_gps",
+      "calframe_r_vs_sr_eqcpu"
+    ]
+  },
+  "table11_unit_of_analysis_audit": {
+    "contrasts_n3_vs_n9": {
+      "calframe_r_vs_sr_eqcpu": {
+        "candidate_display": "CalFrame-R [S]",
+        "exact_n3_wilcoxon_denominator": 8,
+        "exact_n3_wilcoxon_numerator": 2,
+        "exact_n3_wilcoxon_p": 0.25,
+        "mean_delta_fh": 0.031607,
+        "mean_mae_reduction": 0.01544,
+        "min_attainable_two_sided_wilcoxon_p_for_n3": 0.25,
+        "n9_repeated_pairs_losses": 1,
+        "n9_repeated_pairs_wins": 8,
+        "n_independent_workloads": 3,
+        "naive_n9_repeated_wilcoxon_p": 0.011719,
+        "per_workload": {
+          "h2o_8q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.008784,
+              "Y": 0.049431,
+              "Z": 0.000878
+            },
+            "mean_delta_fh": 0.019698,
+            "mean_mae_reduction": 0.009024
+          },
+          "labs_10q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.121866,
+              "Y": 0.030693,
+              "Z": -0.003031
+            },
+            "mean_delta_fh": 0.049843,
+            "mean_mae_reduction": 0.024014
+          },
+          "lih_6q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.00493,
+              "Y": 0.061628,
+              "Z": 0.009284
+            },
+            "mean_delta_fh": 0.025281,
+            "mean_mae_reduction": 0.013282
+          }
+        },
+        "reference_display": "Reset-EqCPU [S]",
+        "workload_losses": 0,
+        "workload_wins": 3
+      },
+      "calframe_r_vs_tket_gps": {
+        "candidate_display": "CalFrame-R [S]",
+        "exact_n3_wilcoxon_denominator": 8,
+        "exact_n3_wilcoxon_numerator": 8,
+        "exact_n3_wilcoxon_p": 1.0,
+        "mean_delta_fh": 0.001213,
+        "mean_mae_reduction": 0.010226,
+        "min_attainable_two_sided_wilcoxon_p_for_n3": 0.25,
+        "n9_repeated_pairs_losses": 5,
+        "n9_repeated_pairs_wins": 4,
+        "n_independent_workloads": 3,
+        "naive_n9_repeated_wilcoxon_p": 0.820312,
+        "per_workload": {
+          "h2o_8q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.034015,
+              "Y": -0.034613,
+              "Z": -0.014303
+            },
+            "mean_delta_fh": -0.004967,
+            "mean_mae_reduction": -0.000325
+          },
+          "labs_10q_slice_b": {
+            "basis_deltas_fh": {
+              "X": -0.107648,
+              "Y": -0.063807,
+              "Z": -0.037324
+            },
+            "mean_delta_fh": -0.069593,
+            "mean_mae_reduction": -0.001081
+          },
+          "lih_6q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.073293,
+              "Y": 0.147613,
+              "Z": 0.013695
+            },
+            "mean_delta_fh": 0.0782,
+            "mean_mae_reduction": 0.032085
+          }
+        },
+        "reference_display": "TKET-GPS [O]",
+        "workload_losses": 2,
+        "workload_wins": 1
+      },
+      "calframe_v_vs_calframe_r": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_n3_wilcoxon_denominator": 8,
+        "exact_n3_wilcoxon_numerator": 2,
+        "exact_n3_wilcoxon_p": 0.25,
+        "mean_delta_fh": 0.067398,
+        "mean_mae_reduction": 0.018671,
+        "min_attainable_two_sided_wilcoxon_p_for_n3": 0.25,
+        "n9_repeated_pairs_losses": 1,
+        "n9_repeated_pairs_wins": 8,
+        "n_independent_workloads": 3,
+        "naive_n9_repeated_wilcoxon_p": 0.011719,
+        "per_workload": {
+          "h2o_8q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.000581,
+              "Y": 0.041142,
+              "Z": 0.033598
+            },
+            "mean_delta_fh": 0.025107,
+            "mean_mae_reduction": 0.008915
+          },
+          "labs_10q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.229933,
+              "Y": 0.225208,
+              "Z": 0.039852
+            },
+            "mean_delta_fh": 0.164998,
+            "mean_mae_reduction": 0.041511
+          },
+          "lih_6q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.032644,
+              "Y": 0.010457,
+              "Z": -0.006834
+            },
+            "mean_delta_fh": 0.012089,
+            "mean_mae_reduction": 0.005587
+          }
+        },
+        "reference_display": "CalFrame-R [S]",
+        "workload_losses": 0,
+        "workload_wins": 3
+      },
+      "calframe_v_vs_sr_eqcpu": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_n3_wilcoxon_denominator": 8,
+        "exact_n3_wilcoxon_numerator": 2,
+        "exact_n3_wilcoxon_p": 0.25,
+        "mean_delta_fh": 0.099005,
+        "mean_mae_reduction": 0.034111,
+        "min_attainable_two_sided_wilcoxon_p_for_n3": 0.25,
+        "n9_repeated_pairs_losses": 0,
+        "n9_repeated_pairs_wins": 9,
+        "n_independent_workloads": 3,
+        "naive_n9_repeated_wilcoxon_p": 0.003906,
+        "per_workload": {
+          "h2o_8q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.009365,
+              "Y": 0.090573,
+              "Z": 0.034476
+            },
+            "mean_delta_fh": 0.044805,
+            "mean_mae_reduction": 0.017938
+          },
+          "labs_10q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.351799,
+              "Y": 0.255901,
+              "Z": 0.036821
+            },
+            "mean_delta_fh": 0.21484,
+            "mean_mae_reduction": 0.065525
+          },
+          "lih_6q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.037574,
+              "Y": 0.072085,
+              "Z": 0.00245
+            },
+            "mean_delta_fh": 0.03737,
+            "mean_mae_reduction": 0.01887
+          }
+        },
+        "reference_display": "Reset-EqCPU [S]",
+        "workload_losses": 0,
+        "workload_wins": 3
+      },
+      "calframe_v_vs_tket_gps": {
+        "candidate_display": "CalFrame-V [O]",
+        "exact_n3_wilcoxon_denominator": 8,
+        "exact_n3_wilcoxon_numerator": 2,
+        "exact_n3_wilcoxon_p": 0.25,
+        "mean_delta_fh": 0.068611,
+        "mean_mae_reduction": 0.028897,
+        "min_attainable_two_sided_wilcoxon_p_for_n3": 0.25,
+        "n9_repeated_pairs_losses": 0,
+        "n9_repeated_pairs_wins": 9,
+        "n_independent_workloads": 3,
+        "naive_n9_repeated_wilcoxon_p": 0.003906,
+        "per_workload": {
+          "h2o_8q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.034596,
+              "Y": 0.006529,
+              "Z": 0.019295
+            },
+            "mean_delta_fh": 0.02014,
+            "mean_mae_reduction": 0.00859
+          },
+          "labs_10q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.122285,
+              "Y": 0.161401,
+              "Z": 0.002528
+            },
+            "mean_delta_fh": 0.095405,
+            "mean_mae_reduction": 0.04043
+          },
+          "lih_6q_slice_b": {
+            "basis_deltas_fh": {
+              "X": 0.105937,
+              "Y": 0.15807,
+              "Z": 0.006861
+            },
+            "mean_delta_fh": 0.090289,
+            "mean_mae_reduction": 0.037672
+          }
+        },
+        "reference_display": "TKET-GPS [O]",
+        "workload_losses": 0,
+        "workload_wins": 3
+      }
+    },
+    "warning": "The 9 pairs in PHASE_QPU_RESULTS.json are 3 workloads x 3 measurement bases {X,Y,Z} on the same 3 compiled circuits (repeated measures). At the true n=3 independent workload unit, minimum attainable two-sided Wilcoxon p = 2 / 2^3 = 0.25. Table 11 should be framed as a descriptive multi-basis diagnostic."
+  }
+}

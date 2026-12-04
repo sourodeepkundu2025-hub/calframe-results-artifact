@@ -1,0 +1,2564 @@
+{
+  "created_utc": "2026-12-04T05:08:53.965229+00:00",
+  "elapsed_seconds": 437.16,
+  "experiment_id": "EXP-V52-TQE-CONTROL-SHARED-PLACEMENT-001",
+  "ibm_network_calls": 0,
+  "lazy_synth_common_calendar_verification": {
+    "protocol": "run_lazy_synthesis_untimed uses fixed identity placement (pi_in=pi_out=id) and evaluates via identical esa.evaluate_undirected_on_snapshots (lower_directed L_Pi + calendar-aware ASAP schedule_native S_Pi + verify_schedule).",
+    "reverified_circuits": [
+      {
+        "all_5_snapshots_schedule_verified": true,
+        "circuit_id": "HS_LiH_6q_m61",
+        "dev0_makespan": 739,
+        "exact_parity_with_ADDED_SOTA_BASELINES": true,
+        "native_cx": 168,
+        "unseen_worst_makespan": 942
+      },
+      {
+        "all_5_snapshots_schedule_verified": true,
+        "circuit_id": "MaxCut_conn10_m22",
+        "dev0_makespan": 455,
+        "exact_parity_with_ADDED_SOTA_BASELINES": true,
+        "native_cx": 127,
+        "unseen_worst_makespan": 605
+      },
+      {
+        "all_5_snapshots_schedule_verified": true,
+        "circuit_id": "LABS_10q_m80",
+        "dev0_makespan": 1281,
+        "exact_parity_with_ADDED_SOTA_BASELINES": true,
+        "native_cx": 372,
+        "unseen_worst_makespan": 1596
+      }
+    ],
+    "verified": true
+  },
+  "qpu_jobs_submitted": 0,
+  "shared_placement_control_heron_10q": {
+    "all_24_new_circuits_noiseless_statevector_verified": true,
+    "arm_summary": {
+      "calframe_r_strict": {
+        "mean_wall_ns_3qpu": 46076.0,
+        "per_qpu": {
+          "ibm_fez": {
+            "mean_esp": 0.480247,
+            "mean_offline_aer_fh": 0.587541,
+            "mean_offline_aer_tvd": 0.435053,
+            "total_2q_depth": 553,
+            "total_cz": 999,
+            "total_wall_ns": 43760.0
+          },
+          "ibm_kingston": {
+            "mean_esp": 0.595417,
+            "mean_offline_aer_fh": 0.792878,
+            "mean_offline_aer_tvd": 0.228257,
+            "total_2q_depth": 553,
+            "total_cz": 999,
+            "total_wall_ns": 45904.0
+          },
+          "ibm_marrakesh": {
+            "mean_esp": 0.469084,
+            "mean_offline_aer_fh": 0.633847,
+            "mean_offline_aer_tvd": 0.392171,
+            "total_2q_depth": 553,
+            "total_cz": 999,
+            "total_wall_ns": 48564.0
+          }
+        },
+        "pooled_mean_esp": 0.514916,
+        "pooled_mean_offline_aer_fh": 0.671422,
+        "pooled_mean_offline_aer_tvd": 0.351827,
+        "total_2q_depth_12w": 553,
+        "total_cz_12w": 999
+      },
+      "calframe_v_open": {
+        "mean_wall_ns_3qpu": 36905.3,
+        "per_qpu": {
+          "ibm_fez": {
+            "mean_esp": 0.564808,
+            "mean_offline_aer_fh": 0.643221,
+            "mean_offline_aer_tvd": 0.383045,
+            "total_2q_depth": 425,
+            "total_cz": 750,
+            "total_wall_ns": 34876.0
+          },
+          "ibm_kingston": {
+            "mean_esp": 0.665208,
+            "mean_offline_aer_fh": 0.83713,
+            "mean_offline_aer_tvd": 0.182495,
+            "total_2q_depth": 425,
+            "total_cz": 750,
+            "total_wall_ns": 37004.0
+          },
+          "ibm_marrakesh": {
+            "mean_esp": 0.549315,
+            "mean_offline_aer_fh": 0.698033,
+            "mean_offline_aer_tvd": 0.329766,
+            "total_2q_depth": 425,
+            "total_cz": 750,
+            "total_wall_ns": 38836.0
+          }
+        },
+        "pooled_mean_esp": 0.59311,
+        "pooled_mean_offline_aer_fh": 0.726128,
+        "pooled_mean_offline_aer_tvd": 0.298436,
+        "total_2q_depth_12w": 425,
+        "total_cz_12w": 750
+      },
+      "tket_gps_native": {
+        "mean_wall_ns_3qpu": 66473.3,
+        "per_qpu": {
+          "ibm_fez": {
+            "mean_esp": 0.402331,
+            "mean_offline_aer_fh": 0.565012,
+            "mean_offline_aer_tvd": 0.464319,
+            "total_2q_depth": 734,
+            "total_cz": 1163,
+            "total_wall_ns": 62488.0
+          },
+          "ibm_kingston": {
+            "mean_esp": 0.512,
+            "mean_offline_aer_fh": 0.777694,
+            "mean_offline_aer_tvd": 0.246904,
+            "total_2q_depth": 734,
+            "total_cz": 1163,
+            "total_wall_ns": 66996.0
+          },
+          "ibm_marrakesh": {
+            "mean_esp": 0.386868,
+            "mean_offline_aer_fh": 0.615119,
+            "mean_offline_aer_tvd": 0.414425,
+            "total_2q_depth": 734,
+            "total_cz": 1163,
+            "total_wall_ns": 69936.0
+          }
+        },
+        "pooled_mean_esp": 0.433733,
+        "pooled_mean_offline_aer_fh": 0.652608,
+        "pooled_mean_offline_aer_tvd": 0.375216,
+        "total_2q_depth_12w": 734,
+        "total_cz_12w": 1163
+      },
+      "tket_gps_shared_placement": {
+        "mean_wall_ns_3qpu": 70428.0,
+        "per_qpu": {
+          "ibm_fez": {
+            "mean_esp": 0.383494,
+            "mean_offline_aer_fh": 0.559105,
+            "mean_offline_aer_tvd": 0.466814,
+            "total_2q_depth": 769,
+            "total_cz": 1233,
+            "total_wall_ns": 65900.0
+          },
+          "ibm_kingston": {
+            "mean_esp": 0.489456,
+            "mean_offline_aer_fh": 0.765589,
+            "mean_offline_aer_tvd": 0.257412,
+            "total_2q_depth": 769,
+            "total_cz": 1233,
+            "total_wall_ns": 70732.0
+          },
+          "ibm_marrakesh": {
+            "mean_esp": 0.363261,
+            "mean_offline_aer_fh": 0.586396,
+            "mean_offline_aer_tvd": 0.439113,
+            "total_2q_depth": 769,
+            "total_cz": 1233,
+            "total_wall_ns": 74652.0
+          }
+        },
+        "pooled_mean_esp": 0.41207,
+        "pooled_mean_offline_aer_fh": 0.63703,
+        "pooled_mean_offline_aer_tvd": 0.387779,
+        "total_2q_depth_12w": 769,
+        "total_cz_12w": 1233
+      },
+      "tket_gps_shared_remapped_input": {
+        "mean_wall_ns_3qpu": 68538.7,
+        "per_qpu": {
+          "ibm_fez": {
+            "mean_esp": 0.400204,
+            "mean_offline_aer_fh": 0.562256,
+            "mean_offline_aer_tvd": 0.464667,
+            "total_2q_depth": 754,
+            "total_cz": 1212,
+            "total_wall_ns": 64160.0
+          },
+          "ibm_kingston": {
+            "mean_esp": 0.505046,
+            "mean_offline_aer_fh": 0.769166,
+            "mean_offline_aer_tvd": 0.253859,
+            "total_2q_depth": 754,
+            "total_cz": 1212,
+            "total_wall_ns": 68864.0
+          },
+          "ibm_marrakesh": {
+            "mean_esp": 0.380485,
+            "mean_offline_aer_fh": 0.594959,
+            "mean_offline_aer_tvd": 0.431792,
+            "total_2q_depth": 754,
+            "total_cz": 1212,
+            "total_wall_ns": 72592.0
+          }
+        },
+        "pooled_mean_esp": 0.428578,
+        "pooled_mean_offline_aer_fh": 0.642127,
+        "pooled_mean_offline_aer_tvd": 0.383439,
+        "total_2q_depth_12w": 754,
+        "total_cz_12w": 1212
+      }
+    },
+    "decomposition": {
+      "attribution_shares": {
+        "aer_fh_from_shared_placement": -0.015578,
+        "aer_fh_from_synthesis_at_shared_placement": 0.089098,
+        "aer_fh_placement_share_pct": -21.19,
+        "aer_fh_synthesis_share_pct": 121.19,
+        "aer_fh_total_gain": 0.07352,
+        "cz_from_shared_placement": -70,
+        "cz_from_synthesis_at_shared_placement": 483,
+        "cz_placement_share_pct": -16.95,
+        "cz_synthesis_share_pct": 116.95,
+        "cz_total_reduction": 413
+      },
+      "identity_placement_calframe_r_vs_tket_native": {
+        "candidate": "calframe_r_strict",
+        "delta_2q_depth_12w": -181,
+        "delta_cz_12w": -164,
+        "delta_esp": 0.081183,
+        "delta_wall_ns_mean_3qpu": -20397.3,
+        "exact_n12_wilcoxon_p": 0.339355,
+        "mean_delta_aer_fh": 0.018813,
+        "n12_losses": 4,
+        "n12_ties": 0,
+        "n12_wins": 8,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": 0.022529,
+          "ibm_kingston": 0.015183,
+          "ibm_marrakesh": 0.018728
+        },
+        "reference": "tket_gps_native",
+        "workload_clustered_ci95_20k": [
+          -0.021998,
+          0.056429
+        ]
+      },
+      "placement_effect_tket_shared_vs_tket_native": {
+        "candidate": "tket_gps_shared_placement",
+        "delta_2q_depth_12w": 35,
+        "delta_cz_12w": 70,
+        "delta_esp": -0.021663,
+        "delta_wall_ns_mean_3qpu": 3954.7,
+        "exact_n12_wilcoxon_p": 0.04248,
+        "mean_delta_aer_fh": -0.015579,
+        "n12_losses": 9,
+        "n12_ties": 0,
+        "n12_wins": 3,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": -0.005907,
+          "ibm_kingston": -0.012105,
+          "ibm_marrakesh": -0.028723
+        },
+        "reference": "tket_gps_native",
+        "workload_clustered_ci95_20k": [
+          -0.027958,
+          -0.003293
+        ]
+      },
+      "sensitivity_calframe_v_vs_tket_shared_remapped": {
+        "candidate": "calframe_v_open",
+        "delta_2q_depth_12w": -329,
+        "delta_cz_12w": -462,
+        "delta_esp": 0.164532,
+        "delta_wall_ns_mean_3qpu": -31633.4,
+        "exact_n12_wilcoxon_p": 0.000977,
+        "mean_delta_aer_fh": 0.084001,
+        "n12_losses": 1,
+        "n12_ties": 0,
+        "n12_wins": 11,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": 0.080965,
+          "ibm_kingston": 0.067964,
+          "ibm_marrakesh": 0.103074
+        },
+        "reference": "tket_gps_shared_remapped_input",
+        "workload_clustered_ci95_20k": [
+          0.051185,
+          0.123591
+        ]
+      },
+      "sensitivity_tket_shared_remapped_vs_tket_native": {
+        "candidate": "tket_gps_shared_remapped_input",
+        "delta_2q_depth_12w": 20,
+        "delta_cz_12w": 49,
+        "delta_esp": -0.005155,
+        "delta_wall_ns_mean_3qpu": 2065.4,
+        "exact_n12_wilcoxon_p": 0.17627,
+        "mean_delta_aer_fh": -0.010481,
+        "n12_losses": 8,
+        "n12_ties": 0,
+        "n12_wins": 4,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": -0.002756,
+          "ibm_kingston": -0.008528,
+          "ibm_marrakesh": -0.02016
+        },
+        "reference": "tket_gps_native",
+        "workload_clustered_ci95_20k": [
+          -0.022014,
+          0.000909
+        ]
+      },
+      "synthesis_effect_calframe_v_vs_tket_shared": {
+        "candidate": "calframe_v_open",
+        "delta_2q_depth_12w": -344,
+        "delta_cz_12w": -483,
+        "delta_esp": 0.18104,
+        "delta_wall_ns_mean_3qpu": -33522.7,
+        "exact_n12_wilcoxon_p": 0.000488,
+        "mean_delta_aer_fh": 0.089098,
+        "n12_losses": 0,
+        "n12_ties": 0,
+        "n12_wins": 12,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": 0.084116,
+          "ibm_kingston": 0.071541,
+          "ibm_marrakesh": 0.111637
+        },
+        "reference": "tket_gps_shared_placement",
+        "workload_clustered_ci95_20k": [
+          0.056185,
+          0.128004
+        ]
+      },
+      "total_gain_calframe_v_vs_tket_native": {
+        "candidate": "calframe_v_open",
+        "delta_2q_depth_12w": -309,
+        "delta_cz_12w": -413,
+        "delta_esp": 0.159377,
+        "delta_wall_ns_mean_3qpu": -29568.0,
+        "exact_n12_wilcoxon_p": 0.002441,
+        "mean_delta_aer_fh": 0.07352,
+        "n12_losses": 1,
+        "n12_ties": 0,
+        "n12_wins": 11,
+        "per_qpu_delta_aer_fh": {
+          "ibm_fez": 0.078209,
+          "ibm_kingston": 0.059436,
+          "ibm_marrakesh": 0.082914
+        },
+        "reference": "tket_gps_native",
+        "workload_clustered_ci95_20k": [
+          0.038642,
+          0.111801
+        ]
+      }
+    },
+    "max_noiseless_tvd": 1.389e-15,
+    "n_workloads": 12,
+    "offline_aer_noise_model_validation": {
+      "mae_vs_frozen_live_backend_aer": 0.011216,
+      "n_circuits_cross_checked": 108,
+      "pearson_r_vs_frozen_live_backend_aer": 0.995578,
+      "pearson_r_vs_physical_qpu_silicon": 0.970224
+    },
+    "per_qpu_records": {
+      "calframe_r_strict": {
+        "ibm_fez": [
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 42,
+            "offline_aer_fh": 0.661447,
+            "offline_aer_tvd": 0.351675,
+            "telemetry_esp": 0.555874,
+            "telemetry_wall_ns": 2976.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 45,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.568913,
+            "offline_aer_tvd": 0.434213,
+            "telemetry_esp": 0.475818,
+            "telemetry_wall_ns": 3684.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 37,
+            "isa_cz": 66,
+            "offline_aer_fh": 0.563808,
+            "offline_aer_tvd": 0.437428,
+            "telemetry_esp": 0.53904,
+            "telemetry_wall_ns": 2928.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 52,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.556878,
+            "offline_aer_tvd": 0.444623,
+            "telemetry_esp": 0.454178,
+            "telemetry_wall_ns": 4064.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.650299,
+            "offline_aer_tvd": 0.35159,
+            "telemetry_esp": 0.639248,
+            "telemetry_wall_ns": 2300.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 112,
+            "offline_aer_fh": 0.467776,
+            "offline_aer_tvd": 0.536943,
+            "telemetry_esp": 0.446525,
+            "telemetry_wall_ns": 3376.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 34,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.733222,
+            "offline_aer_tvd": 0.337318,
+            "telemetry_esp": 0.58739,
+            "telemetry_wall_ns": 2552.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 68,
+            "isa_cz": 110,
+            "offline_aer_fh": 0.617132,
+            "offline_aer_tvd": 0.444342,
+            "telemetry_esp": 0.338299,
+            "telemetry_wall_ns": 5128.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 67,
+            "isa_cz": 122,
+            "offline_aer_fh": 0.481561,
+            "offline_aer_tvd": 0.522796,
+            "telemetry_esp": 0.347145,
+            "telemetry_wall_ns": 5068.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 28,
+            "isa_cz": 57,
+            "offline_aer_fh": 0.751466,
+            "offline_aer_tvd": 0.335572,
+            "telemetry_esp": 0.584295,
+            "telemetry_wall_ns": 2432.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.61464,
+            "offline_aer_tvd": 0.385376,
+            "telemetry_esp": 0.567697,
+            "telemetry_wall_ns": 2616.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 87,
+            "isa_cz": 196,
+            "offline_aer_fh": 0.383348,
+            "offline_aer_tvd": 0.638754,
+            "telemetry_esp": 0.227451,
+            "telemetry_wall_ns": 6636.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_kingston": [
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 42,
+            "offline_aer_fh": 0.851802,
+            "offline_aer_tvd": 0.162222,
+            "telemetry_esp": 0.654334,
+            "telemetry_wall_ns": 3152.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 45,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.811967,
+            "offline_aer_tvd": 0.193002,
+            "telemetry_esp": 0.60473,
+            "telemetry_wall_ns": 3892.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 37,
+            "isa_cz": 66,
+            "offline_aer_fh": 0.791447,
+            "offline_aer_tvd": 0.211114,
+            "telemetry_esp": 0.652473,
+            "telemetry_wall_ns": 3088.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 52,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.776448,
+            "offline_aer_tvd": 0.224408,
+            "telemetry_esp": 0.57937,
+            "telemetry_wall_ns": 4240.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.843675,
+            "offline_aer_tvd": 0.158729,
+            "telemetry_esp": 0.705862,
+            "telemetry_wall_ns": 2500.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 112,
+            "offline_aer_fh": 0.6868,
+            "offline_aer_tvd": 0.321868,
+            "telemetry_esp": 0.574277,
+            "telemetry_wall_ns": 3504.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 34,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.898615,
+            "offline_aer_tvd": 0.153806,
+            "telemetry_esp": 0.705155,
+            "telemetry_wall_ns": 2632.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 68,
+            "isa_cz": 110,
+            "offline_aer_fh": 0.79564,
+            "offline_aer_tvd": 0.253147,
+            "telemetry_esp": 0.477946,
+            "telemetry_wall_ns": 5296.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 67,
+            "isa_cz": 122,
+            "offline_aer_fh": 0.720629,
+            "offline_aer_tvd": 0.283201,
+            "telemetry_esp": 0.491781,
+            "telemetry_wall_ns": 5284.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 28,
+            "isa_cz": 57,
+            "offline_aer_fh": 0.893135,
+            "offline_aer_tvd": 0.186529,
+            "telemetry_esp": 0.66619,
+            "telemetry_wall_ns": 2608.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.824586,
+            "offline_aer_tvd": 0.177199,
+            "telemetry_esp": 0.667518,
+            "telemetry_wall_ns": 2808.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 87,
+            "isa_cz": 196,
+            "offline_aer_fh": 0.619787,
+            "offline_aer_tvd": 0.413856,
+            "telemetry_esp": 0.365369,
+            "telemetry_wall_ns": 6900.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_marrakesh": [
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 42,
+            "offline_aer_fh": 0.69852,
+            "offline_aer_tvd": 0.333121,
+            "telemetry_esp": 0.538214,
+            "telemetry_wall_ns": 3356.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 45,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.681903,
+            "offline_aer_tvd": 0.322884,
+            "telemetry_esp": 0.470957,
+            "telemetry_wall_ns": 4196.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 37,
+            "isa_cz": 66,
+            "offline_aer_fh": 0.649246,
+            "offline_aer_tvd": 0.352187,
+            "telemetry_esp": 0.533315,
+            "telemetry_wall_ns": 3268.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 52,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.629323,
+            "offline_aer_tvd": 0.376172,
+            "telemetry_esp": 0.452033,
+            "telemetry_wall_ns": 4448.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.70583,
+            "offline_aer_tvd": 0.302809,
+            "telemetry_esp": 0.614005,
+            "telemetry_wall_ns": 2668.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 112,
+            "offline_aer_fh": 0.478476,
+            "offline_aer_tvd": 0.530426,
+            "telemetry_esp": 0.441702,
+            "telemetry_wall_ns": 3628.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 34,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.799208,
+            "offline_aer_tvd": 0.276862,
+            "telemetry_esp": 0.588177,
+            "telemetry_wall_ns": 2728.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 68,
+            "isa_cz": 110,
+            "offline_aer_fh": 0.647844,
+            "offline_aer_tvd": 0.411482,
+            "telemetry_esp": 0.335211,
+            "telemetry_wall_ns": 5672.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 67,
+            "isa_cz": 122,
+            "offline_aer_fh": 0.499586,
+            "offline_aer_tvd": 0.502599,
+            "telemetry_esp": 0.34314,
+            "telemetry_wall_ns": 5492.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 28,
+            "isa_cz": 57,
+            "offline_aer_fh": 0.75953,
+            "offline_aer_tvd": 0.324145,
+            "telemetry_esp": 0.542615,
+            "telemetry_wall_ns": 2888.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.673718,
+            "offline_aer_tvd": 0.327587,
+            "telemetry_esp": 0.554522,
+            "telemetry_wall_ns": 2988.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 87,
+            "isa_cz": 196,
+            "offline_aer_fh": 0.382978,
+            "offline_aer_tvd": 0.64578,
+            "telemetry_esp": 0.215118,
+            "telemetry_wall_ns": 7232.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ]
+      },
+      "calframe_v_open": {
+        "ibm_fez": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.661218,
+            "offline_aer_tvd": 0.348746,
+            "telemetry_esp": 0.626783,
+            "telemetry_wall_ns": 2428.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.636845,
+            "offline_aer_tvd": 0.36683,
+            "telemetry_esp": 0.51436,
+            "telemetry_wall_ns": 3436.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.65135,
+            "offline_aer_tvd": 0.352591,
+            "telemetry_esp": 0.701002,
+            "telemetry_wall_ns": 1768.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.568125,
+            "offline_aer_tvd": 0.431928,
+            "telemetry_esp": 0.539964,
+            "telemetry_wall_ns": 3024.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 30,
+            "offline_aer_fh": 0.661207,
+            "offline_aer_tvd": 0.340886,
+            "telemetry_esp": 0.660142,
+            "telemetry_wall_ns": 2060.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 42,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.595131,
+            "offline_aer_tvd": 0.413475,
+            "telemetry_esp": 0.510638,
+            "telemetry_wall_ns": 3316.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 46,
+            "offline_aer_fh": 0.791949,
+            "offline_aer_tvd": 0.313431,
+            "telemetry_esp": 0.664769,
+            "telemetry_wall_ns": 1916.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 19,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.819286,
+            "offline_aer_tvd": 0.272629,
+            "telemetry_esp": 0.72635,
+            "telemetry_wall_ns": 1460.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 56,
+            "isa_cz": 106,
+            "offline_aer_fh": 0.485378,
+            "offline_aer_tvd": 0.513669,
+            "telemetry_esp": 0.389226,
+            "telemetry_wall_ns": 4540.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 33,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.7455,
+            "offline_aer_tvd": 0.322062,
+            "telemetry_esp": 0.584813,
+            "telemetry_wall_ns": 2728.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.61464,
+            "offline_aer_tvd": 0.385376,
+            "telemetry_esp": 0.567697,
+            "telemetry_wall_ns": 2616.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 74,
+            "isa_cz": 147,
+            "offline_aer_fh": 0.488025,
+            "offline_aer_tvd": 0.534917,
+            "telemetry_esp": 0.291948,
+            "telemetry_wall_ns": 5584.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_kingston": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.871405,
+            "offline_aer_tvd": 0.138785,
+            "telemetry_esp": 0.72165,
+            "telemetry_wall_ns": 2580.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.828777,
+            "offline_aer_tvd": 0.177048,
+            "telemetry_esp": 0.627795,
+            "telemetry_wall_ns": 3652.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.859156,
+            "offline_aer_tvd": 0.143977,
+            "telemetry_esp": 0.763228,
+            "telemetry_wall_ns": 1904.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.8118,
+            "offline_aer_tvd": 0.18821,
+            "telemetry_esp": 0.654339,
+            "telemetry_wall_ns": 3216.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 30,
+            "offline_aer_fh": 0.846253,
+            "offline_aer_tvd": 0.156808,
+            "telemetry_esp": 0.728764,
+            "telemetry_wall_ns": 2316.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 42,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.79819,
+            "offline_aer_tvd": 0.207342,
+            "telemetry_esp": 0.629615,
+            "telemetry_wall_ns": 3492.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 46,
+            "offline_aer_fh": 0.919063,
+            "offline_aer_tvd": 0.143067,
+            "telemetry_esp": 0.759957,
+            "telemetry_wall_ns": 1988.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 19,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.94956,
+            "offline_aer_tvd": 0.117043,
+            "telemetry_esp": 0.805327,
+            "telemetry_wall_ns": 1516.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 56,
+            "isa_cz": 106,
+            "offline_aer_fh": 0.726198,
+            "offline_aer_tvd": 0.273853,
+            "telemetry_esp": 0.520441,
+            "telemetry_wall_ns": 4852.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 33,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.897814,
+            "offline_aer_tvd": 0.164184,
+            "telemetry_esp": 0.6725,
+            "telemetry_wall_ns": 2912.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.824586,
+            "offline_aer_tvd": 0.177199,
+            "telemetry_esp": 0.667518,
+            "telemetry_wall_ns": 2808.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 74,
+            "isa_cz": 147,
+            "offline_aer_fh": 0.712761,
+            "offline_aer_tvd": 0.302426,
+            "telemetry_esp": 0.431356,
+            "telemetry_wall_ns": 5768.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_marrakesh": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.757928,
+            "offline_aer_tvd": 0.25939,
+            "telemetry_esp": 0.629393,
+            "telemetry_wall_ns": 2660.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.710537,
+            "offline_aer_tvd": 0.297165,
+            "telemetry_esp": 0.503248,
+            "telemetry_wall_ns": 3776.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.752658,
+            "offline_aer_tvd": 0.252838,
+            "telemetry_esp": 0.669876,
+            "telemetry_wall_ns": 2168.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.66579,
+            "offline_aer_tvd": 0.335248,
+            "telemetry_esp": 0.536919,
+            "telemetry_wall_ns": 3312.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 20,
+            "isa_cz": 30,
+            "offline_aer_fh": 0.717161,
+            "offline_aer_tvd": 0.287841,
+            "telemetry_esp": 0.621208,
+            "telemetry_wall_ns": 2540.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 42,
+            "isa_cz": 72,
+            "offline_aer_fh": 0.629474,
+            "offline_aer_tvd": 0.378858,
+            "telemetry_esp": 0.496722,
+            "telemetry_wall_ns": 3580.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 25,
+            "isa_cz": 46,
+            "offline_aer_fh": 0.82557,
+            "offline_aer_tvd": 0.269886,
+            "telemetry_esp": 0.66719,
+            "telemetry_wall_ns": 2056.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 19,
+            "isa_cz": 38,
+            "offline_aer_fh": 0.846401,
+            "offline_aer_tvd": 0.234638,
+            "telemetry_esp": 0.714588,
+            "telemetry_wall_ns": 1608.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 56,
+            "isa_cz": 106,
+            "offline_aer_fh": 0.492269,
+            "offline_aer_tvd": 0.506854,
+            "telemetry_esp": 0.368172,
+            "telemetry_wall_ns": 5100.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 33,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.795839,
+            "offline_aer_tvd": 0.287935,
+            "telemetry_esp": 0.54048,
+            "telemetry_wall_ns": 3052.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 30,
+            "isa_cz": 58,
+            "offline_aer_fh": 0.673718,
+            "offline_aer_tvd": 0.327587,
+            "telemetry_esp": 0.554522,
+            "telemetry_wall_ns": 2988.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 74,
+            "isa_cz": 147,
+            "offline_aer_fh": 0.509052,
+            "offline_aer_tvd": 0.518956,
+            "telemetry_esp": 0.289461,
+            "telemetry_wall_ns": 5996.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ]
+      },
+      "tket_gps_native": {
+        "ibm_fez": [
+          {
+            "isa_2q_depth": 26,
+            "isa_cz": 34,
+            "offline_aer_fh": 0.644163,
+            "offline_aer_tvd": 0.364515,
+            "telemetry_esp": 0.586819,
+            "telemetry_wall_ns": 2800.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 97,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.468241,
+            "offline_aer_tvd": 0.530892,
+            "telemetry_esp": 0.211873,
+            "telemetry_wall_ns": 8208.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 12,
+            "isa_cz": 26,
+            "offline_aer_fh": 0.67011,
+            "offline_aer_tvd": 0.33125,
+            "telemetry_esp": 0.736404,
+            "telemetry_wall_ns": 1516.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 50,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.530441,
+            "offline_aer_tvd": 0.473894,
+            "telemetry_esp": 0.395683,
+            "telemetry_wall_ns": 4824.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 54,
+            "offline_aer_fh": 0.603222,
+            "offline_aer_tvd": 0.409161,
+            "telemetry_esp": 0.511979,
+            "telemetry_wall_ns": 3480.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 75,
+            "isa_cz": 123,
+            "offline_aer_fh": 0.402207,
+            "offline_aer_tvd": 0.602093,
+            "telemetry_esp": 0.282364,
+            "telemetry_wall_ns": 6284.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 56,
+            "offline_aer_fh": 0.767851,
+            "offline_aer_tvd": 0.336913,
+            "telemetry_esp": 0.574616,
+            "telemetry_wall_ns": 2760.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 55,
+            "isa_cz": 86,
+            "offline_aer_fh": 0.744108,
+            "offline_aer_tvd": 0.37036,
+            "telemetry_esp": 0.425235,
+            "telemetry_wall_ns": 4224.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 108,
+            "isa_cz": 162,
+            "offline_aer_fh": 0.403782,
+            "offline_aer_tvd": 0.595818,
+            "telemetry_esp": 0.181579,
+            "telemetry_wall_ns": 8476.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 89,
+            "offline_aer_fh": 0.69698,
+            "offline_aer_tvd": 0.385633,
+            "telemetry_esp": 0.383563,
+            "telemetry_wall_ns": 4948.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 80,
+            "offline_aer_fh": 0.552888,
+            "offline_aer_tvd": 0.451447,
+            "telemetry_esp": 0.439753,
+            "telemetry_wall_ns": 4000.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 142,
+            "isa_cz": 266,
+            "offline_aer_fh": 0.296147,
+            "offline_aer_tvd": 0.719855,
+            "telemetry_esp": 0.098106,
+            "telemetry_wall_ns": 10968.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_kingston": [
+          {
+            "isa_2q_depth": 26,
+            "isa_cz": 34,
+            "offline_aer_fh": 0.8633,
+            "offline_aer_tvd": 0.141859,
+            "telemetry_esp": 0.680581,
+            "telemetry_wall_ns": 3144.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 97,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.711446,
+            "offline_aer_tvd": 0.292282,
+            "telemetry_esp": 0.335276,
+            "telemetry_wall_ns": 8768.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 12,
+            "isa_cz": 26,
+            "offline_aer_fh": 0.879562,
+            "offline_aer_tvd": 0.122736,
+            "telemetry_esp": 0.787054,
+            "telemetry_wall_ns": 1772.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 50,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.77132,
+            "offline_aer_tvd": 0.23659,
+            "telemetry_esp": 0.510516,
+            "telemetry_wall_ns": 5344.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 54,
+            "offline_aer_fh": 0.839024,
+            "offline_aer_tvd": 0.180658,
+            "telemetry_esp": 0.610151,
+            "telemetry_wall_ns": 3824.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 75,
+            "isa_cz": 123,
+            "offline_aer_fh": 0.672951,
+            "offline_aer_tvd": 0.334902,
+            "telemetry_esp": 0.417744,
+            "telemetry_wall_ns": 6724.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 56,
+            "offline_aer_fh": 0.916556,
+            "offline_aer_tvd": 0.15208,
+            "telemetry_esp": 0.687344,
+            "telemetry_wall_ns": 2864.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 55,
+            "isa_cz": 86,
+            "offline_aer_fh": 0.883787,
+            "offline_aer_tvd": 0.193565,
+            "telemetry_esp": 0.563115,
+            "telemetry_wall_ns": 4408.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 108,
+            "isa_cz": 162,
+            "offline_aer_fh": 0.649731,
+            "offline_aer_tvd": 0.351028,
+            "telemetry_esp": 0.303809,
+            "telemetry_wall_ns": 8900.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 89,
+            "offline_aer_fh": 0.844724,
+            "offline_aer_tvd": 0.228747,
+            "telemetry_esp": 0.489861,
+            "telemetry_wall_ns": 5396.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 80,
+            "offline_aer_fh": 0.791773,
+            "offline_aer_tvd": 0.209801,
+            "telemetry_esp": 0.556437,
+            "telemetry_wall_ns": 4336.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 142,
+            "isa_cz": 266,
+            "offline_aer_fh": 0.508156,
+            "offline_aer_tvd": 0.518601,
+            "telemetry_esp": 0.202112,
+            "telemetry_wall_ns": 11516.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_marrakesh": [
+          {
+            "isa_2q_depth": 26,
+            "isa_cz": 34,
+            "offline_aer_fh": 0.75653,
+            "offline_aer_tvd": 0.254019,
+            "telemetry_esp": 0.57567,
+            "telemetry_wall_ns": 3344.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 97,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.5354,
+            "offline_aer_tvd": 0.467575,
+            "telemetry_esp": 0.214765,
+            "telemetry_wall_ns": 9052.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 12,
+            "isa_cz": 26,
+            "offline_aer_fh": 0.760843,
+            "offline_aer_tvd": 0.250682,
+            "telemetry_esp": 0.676632,
+            "telemetry_wall_ns": 1980.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 50,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.589989,
+            "offline_aer_tvd": 0.416303,
+            "telemetry_esp": 0.378159,
+            "telemetry_wall_ns": 5608.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 54,
+            "offline_aer_fh": 0.705834,
+            "offline_aer_tvd": 0.31725,
+            "telemetry_esp": 0.495201,
+            "telemetry_wall_ns": 4000.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 75,
+            "isa_cz": 123,
+            "offline_aer_fh": 0.467779,
+            "offline_aer_tvd": 0.541551,
+            "telemetry_esp": 0.271716,
+            "telemetry_wall_ns": 6976.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 36,
+            "isa_cz": 56,
+            "offline_aer_fh": 0.814561,
+            "offline_aer_tvd": 0.278848,
+            "telemetry_esp": 0.565589,
+            "telemetry_wall_ns": 3032.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 55,
+            "isa_cz": 86,
+            "offline_aer_fh": 0.76959,
+            "offline_aer_tvd": 0.311767,
+            "telemetry_esp": 0.430405,
+            "telemetry_wall_ns": 4516.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 108,
+            "isa_cz": 162,
+            "offline_aer_fh": 0.412822,
+            "offline_aer_tvd": 0.584583,
+            "telemetry_esp": 0.182468,
+            "telemetry_wall_ns": 9184.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 89,
+            "offline_aer_fh": 0.666824,
+            "offline_aer_tvd": 0.426462,
+            "telemetry_esp": 0.333272,
+            "telemetry_wall_ns": 5748.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 44,
+            "isa_cz": 80,
+            "offline_aer_fh": 0.612151,
+            "offline_aer_tvd": 0.393893,
+            "telemetry_esp": 0.426873,
+            "telemetry_wall_ns": 4564.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 142,
+            "isa_cz": 266,
+            "offline_aer_fh": 0.289104,
+            "offline_aer_tvd": 0.730171,
+            "telemetry_esp": 0.091661,
+            "telemetry_wall_ns": 11932.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ]
+      },
+      "tket_gps_shared_placement": {
+        "ibm_fez": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.639305,
+            "offline_aer_tvd": 0.369742,
+            "telemetry_esp": 0.588144,
+            "telemetry_wall_ns": 2836.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.505745,
+            "offline_aer_tvd": 0.496224,
+            "telemetry_esp": 0.240082,
+            "telemetry_wall_ns": 7532.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 23,
+            "isa_cz": 37,
+            "offline_aer_fh": 0.645824,
+            "offline_aer_tvd": 0.357817,
+            "telemetry_esp": 0.637504,
+            "telemetry_wall_ns": 2240.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.535256,
+            "offline_aer_tvd": 0.466504,
+            "telemetry_esp": 0.413014,
+            "telemetry_wall_ns": 4540.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 47,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.603589,
+            "offline_aer_tvd": 0.411489,
+            "telemetry_esp": 0.417494,
+            "telemetry_wall_ns": 4516.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.441529,
+            "offline_aer_tvd": 0.562179,
+            "telemetry_esp": 0.321172,
+            "telemetry_wall_ns": 5728.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.753651,
+            "offline_aer_tvd": 0.346083,
+            "telemetry_esp": 0.537417,
+            "telemetry_wall_ns": 3004.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 87,
+            "offline_aer_fh": 0.708594,
+            "offline_aer_tvd": 0.369189,
+            "telemetry_esp": 0.410851,
+            "telemetry_wall_ns": 4136.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 165,
+            "offline_aer_fh": 0.397681,
+            "offline_aer_tvd": 0.602598,
+            "telemetry_esp": 0.187638,
+            "telemetry_wall_ns": 8280.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 58,
+            "isa_cz": 93,
+            "offline_aer_fh": 0.696532,
+            "offline_aer_tvd": 0.387614,
+            "telemetry_esp": 0.35573,
+            "telemetry_wall_ns": 5360.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.532688,
+            "offline_aer_tvd": 0.46814,
+            "telemetry_esp": 0.435992,
+            "telemetry_wall_ns": 4016.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 311,
+            "offline_aer_fh": 0.248863,
+            "offline_aer_tvd": 0.764188,
+            "telemetry_esp": 0.056885,
+            "telemetry_wall_ns": 13712.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_kingston": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.844509,
+            "offline_aer_tvd": 0.161246,
+            "telemetry_esp": 0.669766,
+            "telemetry_wall_ns": 3124.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.721831,
+            "offline_aer_tvd": 0.28154,
+            "telemetry_esp": 0.365293,
+            "telemetry_wall_ns": 7980.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 23,
+            "isa_cz": 37,
+            "offline_aer_fh": 0.861472,
+            "offline_aer_tvd": 0.143957,
+            "telemetry_esp": 0.707511,
+            "telemetry_wall_ns": 2488.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.762642,
+            "offline_aer_tvd": 0.241498,
+            "telemetry_esp": 0.519671,
+            "telemetry_wall_ns": 5124.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 47,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.796407,
+            "offline_aer_tvd": 0.223989,
+            "telemetry_esp": 0.513144,
+            "telemetry_wall_ns": 4956.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.687709,
+            "offline_aer_tvd": 0.317486,
+            "telemetry_esp": 0.444812,
+            "telemetry_wall_ns": 6120.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.889751,
+            "offline_aer_tvd": 0.170681,
+            "telemetry_esp": 0.659246,
+            "telemetry_wall_ns": 3076.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 87,
+            "offline_aer_fh": 0.850983,
+            "offline_aer_tvd": 0.213323,
+            "telemetry_esp": 0.525856,
+            "telemetry_wall_ns": 4336.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 165,
+            "offline_aer_fh": 0.650945,
+            "offline_aer_tvd": 0.351795,
+            "telemetry_esp": 0.312973,
+            "telemetry_wall_ns": 8728.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 58,
+            "isa_cz": 93,
+            "offline_aer_fh": 0.849927,
+            "offline_aer_tvd": 0.225911,
+            "telemetry_esp": 0.466287,
+            "telemetry_wall_ns": 5832.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.780923,
+            "offline_aer_tvd": 0.222107,
+            "telemetry_esp": 0.556708,
+            "telemetry_wall_ns": 4312.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 311,
+            "offline_aer_fh": 0.489966,
+            "offline_aer_tvd": 0.535406,
+            "telemetry_esp": 0.132201,
+            "telemetry_wall_ns": 14656.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_marrakesh": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.724587,
+            "offline_aer_tvd": 0.292593,
+            "telemetry_esp": 0.56561,
+            "telemetry_wall_ns": 3268.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.530193,
+            "offline_aer_tvd": 0.47197,
+            "telemetry_esp": 0.231195,
+            "telemetry_wall_ns": 8320.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 23,
+            "isa_cz": 37,
+            "offline_aer_fh": 0.747802,
+            "offline_aer_tvd": 0.257274,
+            "telemetry_esp": 0.590887,
+            "telemetry_wall_ns": 2864.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 73,
+            "offline_aer_fh": 0.589658,
+            "offline_aer_tvd": 0.41435,
+            "telemetry_esp": 0.381702,
+            "telemetry_wall_ns": 5420.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 47,
+            "isa_cz": 60,
+            "offline_aer_fh": 0.630152,
+            "offline_aer_tvd": 0.396352,
+            "telemetry_esp": 0.387301,
+            "telemetry_wall_ns": 5212.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.46869,
+            "offline_aer_tvd": 0.534649,
+            "telemetry_esp": 0.302558,
+            "telemetry_wall_ns": 6328.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.760285,
+            "offline_aer_tvd": 0.317458,
+            "telemetry_esp": 0.540037,
+            "telemetry_wall_ns": 3196.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 53,
+            "isa_cz": 87,
+            "offline_aer_fh": 0.691305,
+            "offline_aer_tvd": 0.378126,
+            "telemetry_esp": 0.398061,
+            "telemetry_wall_ns": 4596.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 165,
+            "offline_aer_fh": 0.415165,
+            "offline_aer_tvd": 0.584017,
+            "telemetry_esp": 0.177209,
+            "telemetry_wall_ns": 9216.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 58,
+            "isa_cz": 93,
+            "offline_aer_fh": 0.667051,
+            "offline_aer_tvd": 0.421036,
+            "telemetry_esp": 0.313683,
+            "telemetry_wall_ns": 6196.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.598339,
+            "offline_aer_tvd": 0.401744,
+            "telemetry_esp": 0.423379,
+            "telemetry_wall_ns": 4540.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 311,
+            "offline_aer_fh": 0.213522,
+            "offline_aer_tvd": 0.799781,
+            "telemetry_esp": 0.047515,
+            "telemetry_wall_ns": 15496.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ]
+      },
+      "tket_gps_shared_remapped_input": {
+        "ibm_fez": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.62886,
+            "offline_aer_tvd": 0.380484,
+            "telemetry_esp": 0.608012,
+            "telemetry_wall_ns": 2604.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.502031,
+            "offline_aer_tvd": 0.500131,
+            "telemetry_esp": 0.23285,
+            "telemetry_wall_ns": 7700.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 15,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.648354,
+            "offline_aer_tvd": 0.354895,
+            "telemetry_esp": 0.698469,
+            "telemetry_wall_ns": 1744.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 43,
+            "isa_cz": 75,
+            "offline_aer_fh": 0.526743,
+            "offline_aer_tvd": 0.47392,
+            "telemetry_esp": 0.420405,
+            "telemetry_wall_ns": 4416.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.606758,
+            "offline_aer_tvd": 0.411,
+            "telemetry_esp": 0.423451,
+            "telemetry_wall_ns": 4452.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.441276,
+            "offline_aer_tvd": 0.561836,
+            "telemetry_esp": 0.31364,
+            "telemetry_wall_ns": 5824.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.753651,
+            "offline_aer_tvd": 0.346083,
+            "telemetry_esp": 0.537417,
+            "telemetry_wall_ns": 3004.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 62,
+            "offline_aer_fh": 0.770049,
+            "offline_aer_tvd": 0.313949,
+            "telemetry_esp": 0.536957,
+            "telemetry_wall_ns": 2964.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 166,
+            "offline_aer_fh": 0.401324,
+            "offline_aer_tvd": 0.599578,
+            "telemetry_esp": 0.188599,
+            "telemetry_wall_ns": 8232.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 62,
+            "isa_cz": 99,
+            "offline_aer_fh": 0.687825,
+            "offline_aer_tvd": 0.399364,
+            "telemetry_esp": 0.35065,
+            "telemetry_wall_ns": 5396.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.532688,
+            "offline_aer_tvd": 0.46814,
+            "telemetry_esp": 0.435992,
+            "telemetry_wall_ns": 4016.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 313,
+            "offline_aer_fh": 0.247515,
+            "offline_aer_tvd": 0.766625,
+            "telemetry_esp": 0.056003,
+            "telemetry_wall_ns": 13808.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_kingston": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.8419,
+            "offline_aer_tvd": 0.164175,
+            "telemetry_esp": 0.693162,
+            "telemetry_wall_ns": 2860.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.722303,
+            "offline_aer_tvd": 0.281052,
+            "telemetry_esp": 0.356006,
+            "telemetry_wall_ns": 8204.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 15,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.874228,
+            "offline_aer_tvd": 0.131018,
+            "telemetry_esp": 0.751029,
+            "telemetry_wall_ns": 2008.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 43,
+            "isa_cz": 75,
+            "offline_aer_fh": 0.752966,
+            "offline_aer_tvd": 0.250775,
+            "telemetry_esp": 0.531662,
+            "telemetry_wall_ns": 4936.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.797409,
+            "offline_aer_tvd": 0.223012,
+            "telemetry_esp": 0.516622,
+            "telemetry_wall_ns": 4916.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.68631,
+            "offline_aer_tvd": 0.318579,
+            "telemetry_esp": 0.441593,
+            "telemetry_wall_ns": 6224.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.889751,
+            "offline_aer_tvd": 0.170681,
+            "telemetry_esp": 0.659246,
+            "telemetry_wall_ns": 3076.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 62,
+            "offline_aer_fh": 0.888634,
+            "offline_aer_tvd": 0.167066,
+            "telemetry_esp": 0.647276,
+            "telemetry_wall_ns": 3068.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 166,
+            "offline_aer_fh": 0.650745,
+            "offline_aer_tvd": 0.352725,
+            "telemetry_esp": 0.316051,
+            "telemetry_wall_ns": 8664.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 62,
+            "isa_cz": 99,
+            "offline_aer_fh": 0.847522,
+            "offline_aer_tvd": 0.233605,
+            "telemetry_esp": 0.461321,
+            "telemetry_wall_ns": 5812.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.780923,
+            "offline_aer_tvd": 0.222107,
+            "telemetry_esp": 0.556708,
+            "telemetry_wall_ns": 4312.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 313,
+            "offline_aer_fh": 0.4973,
+            "offline_aer_tvd": 0.531514,
+            "telemetry_esp": 0.129881,
+            "telemetry_wall_ns": 14784.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ],
+        "ibm_marrakesh": [
+          {
+            "isa_2q_depth": 29,
+            "isa_cz": 40,
+            "offline_aer_fh": 0.72315,
+            "offline_aer_tvd": 0.295523,
+            "telemetry_esp": 0.587837,
+            "telemetry_wall_ns": 2992.0,
+            "workload_id": "lih_6q_slice_a"
+          },
+          {
+            "isa_2q_depth": 92,
+            "isa_cz": 109,
+            "offline_aer_fh": 0.529611,
+            "offline_aer_tvd": 0.47197,
+            "telemetry_esp": 0.223134,
+            "telemetry_wall_ns": 8572.0,
+            "workload_id": "lih_6q_slice_b"
+          },
+          {
+            "isa_2q_depth": 15,
+            "isa_cz": 31,
+            "offline_aer_fh": 0.751313,
+            "offline_aer_tvd": 0.252879,
+            "telemetry_esp": 0.640789,
+            "telemetry_wall_ns": 2364.0,
+            "workload_id": "h2o_8q_slice_a"
+          },
+          {
+            "isa_2q_depth": 43,
+            "isa_cz": 75,
+            "offline_aer_fh": 0.582041,
+            "offline_aer_tvd": 0.422162,
+            "telemetry_esp": 0.39416,
+            "telemetry_wall_ns": 5196.0,
+            "workload_id": "h2o_8q_slice_b"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 59,
+            "offline_aer_fh": 0.636148,
+            "offline_aer_tvd": 0.391469,
+            "telemetry_esp": 0.39364,
+            "telemetry_wall_ns": 5180.0,
+            "workload_id": "uccsd_e2_o6_slice"
+          },
+          {
+            "isa_2q_depth": 70,
+            "isa_cz": 114,
+            "offline_aer_fh": 0.470452,
+            "offline_aer_tvd": 0.533109,
+            "telemetry_esp": 0.295474,
+            "telemetry_wall_ns": 6472.0,
+            "workload_id": "uccsd_e4_o8_slice"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 65,
+            "offline_aer_fh": 0.760285,
+            "offline_aer_tvd": 0.317458,
+            "telemetry_esp": 0.540037,
+            "telemetry_wall_ns": 3196.0,
+            "workload_id": "labs_10q_slice_a"
+          },
+          {
+            "isa_2q_depth": 41,
+            "isa_cz": 62,
+            "offline_aer_fh": 0.799465,
+            "offline_aer_tvd": 0.285243,
+            "telemetry_esp": 0.538405,
+            "telemetry_wall_ns": 3156.0,
+            "workload_id": "labs_10q_slice_b"
+          },
+          {
+            "isa_2q_depth": 104,
+            "isa_cz": 166,
+            "offline_aer_fh": 0.415399,
+            "offline_aer_tvd": 0.582828,
+            "telemetry_esp": 0.178787,
+            "telemetry_wall_ns": 9144.0,
+            "workload_id": "chem_jw_uccsd_10q"
+          },
+          {
+            "isa_2q_depth": 62,
+            "isa_cz": 99,
+            "offline_aer_fh": 0.661299,
+            "offline_aer_tvd": 0.425848,
+            "telemetry_esp": 0.303684,
+            "telemetry_wall_ns": 6140.0,
+            "workload_id": "ising_heis_trotter_10q"
+          },
+          {
+            "isa_2q_depth": 46,
+            "isa_cz": 79,
+            "offline_aer_fh": 0.598339,
+            "offline_aer_tvd": 0.401744,
+            "telemetry_esp": 0.423379,
+            "telemetry_wall_ns": 4540.0,
+            "workload_id": "qaoa_pubo_mixer_10q"
+          },
+          {
+            "isa_2q_depth": 165,
+            "isa_cz": 313,
+            "offline_aer_fh": 0.21201,
+            "offline_aer_tvd": 0.801268,
+            "telemetry_esp": 0.046492,
+            "telemetry_wall_ns": 15640.0,
+            "workload_id": "random_pauli_10q"
+          }
+        ]
+      }
+    },
+    "per_workload_circuits": [
+      {
+        "calframe_v_init_layout": [
+          2,
+          3,
+          4,
+          8,
+          9,
+          5,
+          7,
+          1,
+          6,
+          0
+        ],
+        "category": "real_molecular",
+        "cz_counts": {
+          "calframe_r_strict": 42,
+          "calframe_v_open": 38,
+          "tket_gps_native": 34,
+          "tket_gps_shared_placement": 40,
+          "tket_gps_shared_remapped_input": 40
+        },
+        "depth_2q": {
+          "calframe_r_strict": 36,
+          "calframe_v_open": 29,
+          "tket_gps_native": 26,
+          "tket_gps_shared_placement": 29,
+          "tket_gps_shared_remapped_input": 29
+        },
+        "shared_placement_noiseless_tvd": 2.7668839441830073e-16,
+        "shared_remapped_noiseless_tvd": 1.700029006457271e-16,
+        "tket_native_init_layout": [
+          8,
+          6,
+          7,
+          4,
+          5,
+          9,
+          0,
+          1,
+          2,
+          3
+        ],
+        "workload_id": "lih_6q_slice_a"
+      },
+      {
+        "calframe_v_init_layout": [
+          8,
+          7,
+          6,
+          0,
+          2,
+          5,
+          9,
+          1,
+          4,
+          3
+        ],
+        "category": "real_molecular",
+        "cz_counts": {
+          "calframe_r_strict": 73,
+          "calframe_v_open": 59,
+          "tket_gps_native": 114,
+          "tket_gps_shared_placement": 109,
+          "tket_gps_shared_remapped_input": 109
+        },
+        "depth_2q": {
+          "calframe_r_strict": 45,
+          "calframe_v_open": 41,
+          "tket_gps_native": 97,
+          "tket_gps_shared_placement": 92,
+          "tket_gps_shared_remapped_input": 92
+        },
+        "shared_placement_noiseless_tvd": 5.713745448998608e-16,
+        "shared_remapped_noiseless_tvd": 9.486633483976603e-16,
+        "tket_native_init_layout": [
+          0,
+          1,
+          6,
+          7,
+          5,
+          3,
+          2,
+          9,
+          8,
+          4
+        ],
+        "workload_id": "lih_6q_slice_b"
+      },
+      {
+        "calframe_v_init_layout": [
+          2,
+          0,
+          1,
+          3,
+          9,
+          8,
+          7,
+          6,
+          4,
+          5
+        ],
+        "category": "real_molecular",
+        "cz_counts": {
+          "calframe_r_strict": 66,
+          "calframe_v_open": 31,
+          "tket_gps_native": 26,
+          "tket_gps_shared_placement": 37,
+          "tket_gps_shared_remapped_input": 31
+        },
+        "depth_2q": {
+          "calframe_r_strict": 37,
+          "calframe_v_open": 20,
+          "tket_gps_native": 12,
+          "tket_gps_shared_placement": 23,
+          "tket_gps_shared_remapped_input": 15
+        },
+        "shared_placement_noiseless_tvd": 1.7151739555541778e-16,
+        "shared_remapped_noiseless_tvd": 2.8181463781508376e-16,
+        "tket_native_init_layout": [
+          5,
+          7,
+          8,
+          9,
+          4,
+          2,
+          1,
+          3,
+          0,
+          6
+        ],
+        "workload_id": "h2o_8q_slice_a"
+      },
+      {
+        "calframe_v_init_layout": [
+          1,
+          6,
+          2,
+          3,
+          9,
+          8,
+          7,
+          0,
+          5,
+          4
+        ],
+        "category": "real_molecular",
+        "cz_counts": {
+          "calframe_r_strict": 72,
+          "calframe_v_open": 65,
+          "tket_gps_native": 73,
+          "tket_gps_shared_placement": 73,
+          "tket_gps_shared_remapped_input": 75
+        },
+        "depth_2q": {
+          "calframe_r_strict": 52,
+          "calframe_v_open": 36,
+          "tket_gps_native": 50,
+          "tket_gps_shared_placement": 41,
+          "tket_gps_shared_remapped_input": 43
+        },
+        "shared_placement_noiseless_tvd": 4.067757144576162e-16,
+        "shared_remapped_noiseless_tvd": 5.94351160627081e-16,
+        "tket_native_init_layout": [
+          0,
+          1,
+          2,
+          9,
+          5,
+          8,
+          7,
+          6,
+          3,
+          4
+        ],
+        "workload_id": "h2o_8q_slice_b"
+      },
+      {
+        "calframe_v_init_layout": [
+          5,
+          3,
+          4,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6
+        ],
+        "category": "real_uccsd",
+        "cz_counts": {
+          "calframe_r_strict": 31,
+          "calframe_v_open": 30,
+          "tket_gps_native": 54,
+          "tket_gps_shared_placement": 60,
+          "tket_gps_shared_remapped_input": 59
+        },
+        "depth_2q": {
+          "calframe_r_strict": 25,
+          "calframe_v_open": 20,
+          "tket_gps_native": 36,
+          "tket_gps_shared_placement": 47,
+          "tket_gps_shared_remapped_input": 46
+        },
+        "shared_placement_noiseless_tvd": 3.0978535979931526e-16,
+        "shared_remapped_noiseless_tvd": 7.72810838218195e-16,
+        "tket_native_init_layout": [
+          8,
+          3,
+          5,
+          4,
+          9,
+          7,
+          0,
+          1,
+          2,
+          6
+        ],
+        "workload_id": "uccsd_e2_o6_slice"
+      },
+      {
+        "calframe_v_init_layout": [
+          3,
+          4,
+          8,
+          7,
+          9,
+          5,
+          2,
+          1,
+          6,
+          0
+        ],
+        "category": "real_uccsd",
+        "cz_counts": {
+          "calframe_r_strict": 112,
+          "calframe_v_open": 72,
+          "tket_gps_native": 123,
+          "tket_gps_shared_placement": 114,
+          "tket_gps_shared_remapped_input": 114
+        },
+        "depth_2q": {
+          "calframe_r_strict": 44,
+          "calframe_v_open": 42,
+          "tket_gps_native": 75,
+          "tket_gps_shared_placement": 70,
+          "tket_gps_shared_remapped_input": 70
+        },
+        "shared_placement_noiseless_tvd": 5.464338488740476e-16,
+        "shared_remapped_noiseless_tvd": 4.3730349531509273e-16,
+        "tket_native_init_layout": [
+          5,
+          9,
+          1,
+          2,
+          3,
+          4,
+          8,
+          7,
+          0,
+          6
+        ],
+        "workload_id": "uccsd_e4_o8_slice"
+      },
+      {
+        "calframe_v_init_layout": [
+          6,
+          0,
+          5,
+          4,
+          9,
+          3,
+          7,
+          8,
+          2,
+          1
+        ],
+        "category": "real_labs",
+        "cz_counts": {
+          "calframe_r_strict": 60,
+          "calframe_v_open": 46,
+          "tket_gps_native": 56,
+          "tket_gps_shared_placement": 65,
+          "tket_gps_shared_remapped_input": 65
+        },
+        "depth_2q": {
+          "calframe_r_strict": 34,
+          "calframe_v_open": 25,
+          "tket_gps_native": 36,
+          "tket_gps_shared_placement": 41,
+          "tket_gps_shared_remapped_input": 41
+        },
+        "shared_placement_noiseless_tvd": 4.3676828441532756e-16,
+        "shared_remapped_noiseless_tvd": 4.3676828441532756e-16,
+        "tket_native_init_layout": [
+          0,
+          1,
+          7,
+          8,
+          5,
+          3,
+          6,
+          9,
+          4,
+          2
+        ],
+        "workload_id": "labs_10q_slice_a"
+      },
+      {
+        "calframe_v_init_layout": [
+          4,
+          3,
+          8,
+          6,
+          7,
+          9,
+          5,
+          2,
+          1,
+          0
+        ],
+        "category": "real_labs",
+        "cz_counts": {
+          "calframe_r_strict": 110,
+          "calframe_v_open": 38,
+          "tket_gps_native": 86,
+          "tket_gps_shared_placement": 87,
+          "tket_gps_shared_remapped_input": 62
+        },
+        "depth_2q": {
+          "calframe_r_strict": 68,
+          "calframe_v_open": 19,
+          "tket_gps_native": 55,
+          "tket_gps_shared_placement": 53,
+          "tket_gps_shared_remapped_input": 41
+        },
+        "shared_placement_noiseless_tvd": 5.853732750417509e-16,
+        "shared_remapped_noiseless_tvd": 3.9519720190225e-16,
+        "tket_native_init_layout": [
+          3,
+          5,
+          1,
+          0,
+          6,
+          7,
+          9,
+          8,
+          4,
+          2
+        ],
+        "workload_id": "labs_10q_slice_b"
+      },
+      {
+        "calframe_v_init_layout": [
+          0,
+          1,
+          3,
+          2,
+          8,
+          9,
+          4,
+          5,
+          7,
+          6
+        ],
+        "category": "v1_structured_10q",
+        "cz_counts": {
+          "calframe_r_strict": 122,
+          "calframe_v_open": 106,
+          "tket_gps_native": 162,
+          "tket_gps_shared_placement": 165,
+          "tket_gps_shared_remapped_input": 166
+        },
+        "depth_2q": {
+          "calframe_r_strict": 67,
+          "calframe_v_open": 56,
+          "tket_gps_native": 108,
+          "tket_gps_shared_placement": 104,
+          "tket_gps_shared_remapped_input": 104
+        },
+        "shared_placement_noiseless_tvd": 1.1450987591954051e-15,
+        "shared_remapped_noiseless_tvd": 8.042899706699538e-16,
+        "tket_native_init_layout": [
+          6,
+          9,
+          7,
+          5,
+          4,
+          8,
+          1,
+          3,
+          0,
+          2
+        ],
+        "workload_id": "chem_jw_uccsd_10q"
+      },
+      {
+        "calframe_v_init_layout": [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0,
+          9,
+          8,
+          7,
+          6
+        ],
+        "category": "v1_structured_10q",
+        "cz_counts": {
+          "calframe_r_strict": 57,
+          "calframe_v_open": 60,
+          "tket_gps_native": 89,
+          "tket_gps_shared_placement": 93,
+          "tket_gps_shared_remapped_input": 99
+        },
+        "depth_2q": {
+          "calframe_r_strict": 28,
+          "calframe_v_open": 33,
+          "tket_gps_native": 53,
+          "tket_gps_shared_placement": 58,
+          "tket_gps_shared_remapped_input": 62
+        },
+        "shared_placement_noiseless_tvd": 1.07032572030498e-15,
+        "shared_remapped_noiseless_tvd": 1.3894412912796828e-15,
+        "tket_native_init_layout": [
+          4,
+          1,
+          2,
+          5,
+          3,
+          0,
+          9,
+          7,
+          6,
+          8
+        ],
+        "workload_id": "ising_heis_trotter_10q"
+      },
+      {
+        "calframe_v_init_layout": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "category": "v1_structured_10q",
+        "cz_counts": {
+          "calframe_r_strict": 58,
+          "calframe_v_open": 58,
+          "tket_gps_native": 80,
+          "tket_gps_shared_placement": 79,
+          "tket_gps_shared_remapped_input": 79
+        },
+        "depth_2q": {
+          "calframe_r_strict": 30,
+          "calframe_v_open": 30,
+          "tket_gps_native": 44,
+          "tket_gps_shared_placement": 46,
+          "tket_gps_shared_remapped_input": 46
+        },
+        "shared_placement_noiseless_tvd": 3.0603578430721023e-16,
+        "shared_remapped_noiseless_tvd": 3.0603578430721023e-16,
+        "tket_native_init_layout": [
+          6,
+          8,
+          7,
+          9,
+          5,
+          4,
+          0,
+          1,
+          2,
+          3
+        ],
+        "workload_id": "qaoa_pubo_mixer_10q"
+      },
+      {
+        "calframe_v_init_layout": [
+          4,
+          5,
+          2,
+          0,
+          8,
+          7,
+          9,
+          1,
+          3,
+          6
+        ],
+        "category": "v1_structured_10q",
+        "cz_counts": {
+          "calframe_r_strict": 196,
+          "calframe_v_open": 147,
+          "tket_gps_native": 266,
+          "tket_gps_shared_placement": 311,
+          "tket_gps_shared_remapped_input": 313
+        },
+        "depth_2q": {
+          "calframe_r_strict": 87,
+          "calframe_v_open": 74,
+          "tket_gps_native": 142,
+          "tket_gps_shared_placement": 165,
+          "tket_gps_shared_remapped_input": 165
+        },
+        "shared_placement_noiseless_tvd": 6.080460149604386e-16,
+        "shared_remapped_noiseless_tvd": 6.746365599358002e-16,
+        "tket_native_init_layout": [
+          1,
+          9,
+          2,
+          0,
+          8,
+          7,
+          3,
+          4,
+          5,
+          6
+        ],
+        "workload_id": "random_pauli_10q"
+      }
+    ],
+    "qpus": [
+      "ibm_fez",
+      "ibm_marrakesh",
+      "ibm_kingston"
+    ],
+    "shots_per_circuit": 2048
+  }
+}

@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: >-
+  If you use these experimental result datasets or verification scripts, please
+  cite the CalFrame manuscript and this reproducibility archive using the
+  metadata below. Data artifacts are licensed under CC-BY-4.0; standalone
+  verification scripts are licensed under the MIT License.
+title: >-
+  CalFrame: Calendar-Aware Carried Clifford-Frame Synthesis for Pauli Circuits
+  under Superconducting Hardware Heterogeneity (Reproducibility Results Archive)
+type: dataset
+version: 1.0.0
+date-released: 2026-12-04
+authors:
+  - family-names: Kundu
+    given-names: Sourodeep
+    affiliation: >-
+      School of Computer Science and Engineering (SCOPE), Vellore Institute of
+      Technology, Vellore, Tamil Nadu, India
+  - family-names: Vijayashree
+    given-names: J.
+    affiliation: >-
+      School of Computer Science and Engineering (SCOPE), Vellore Institute of
+      Technology, Vellore, Tamil Nadu, India
+  - family-names: Jayashree
+    given-names: J.
+    affiliation: >-
+      School of Computer Science and Engineering (SCOPE), Vellore Institute of
+      Technology, Vellore, Tamil Nadu, India
+repository-code: "https://github.com/sourodeepkundu2025-hub/calframe-results-artifact"
+url: "https://github.com/sourodeepkundu2025-hub/calframe-results-artifact"
+license: CC-BY-4.0
+keywords:
+  - quantum compilation
+  - Pauli exponentials
+  - carried Clifford frame
+  - superconducting quantum processors
+  - IBM Heron r2
+  - hardware heterogeneity
+  - reproducibility archive

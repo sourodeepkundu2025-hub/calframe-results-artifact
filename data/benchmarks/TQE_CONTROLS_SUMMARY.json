@@ -1,0 +1,131 @@
+{
+  "artifacts": {
+    "holm_and_stats_audit": {
+      "bytes": 15402,
+      "path": "experiments/v5_tqe_controls/HOLM_AND_STATS_AUDIT.json",
+      "sha256": "656777a2782952f1331578887a307588475b9729da77ae160ae0fb29fcaec93b"
+    },
+    "lih_29term_audit": {
+      "bytes": 42433,
+      "path": "experiments/v5_tqe_controls/LIH_29TERM_AUDIT.json",
+      "sha256": "0d36259c478de530f784a193a2404e63dda7eaeeb57e142c68fd28001f11036c"
+    },
+    "selective_flush_crossover": {
+      "bytes": 76500,
+      "path": "experiments/v5_tqe_controls/SELECTIVE_FLUSH_CROSSOVER.json",
+      "sha256": "2ececedc0d53ef94b2224aee2cfa553f3472ddf80ddb9022c34b5935e0d0f50a"
+    },
+    "shared_placement_control": {
+      "bytes": 77461,
+      "path": "experiments/v5_tqe_controls/SHARED_PLACEMENT_CONTROL.json",
+      "sha256": "71378ce52b432ef2402a2ff4d3a137381a226ed0f409d15355b8750702bf81f6"
+    }
+  },
+  "created_utc": "2026-12-04T05:08:54.018076+00:00",
+  "experiment_id": "EXP-V52-TQE-CONTROLS-SUMMARY-001",
+  "frozen_files_modified": 0,
+  "headlines": {
+    "major1a_factorial_exact_parity": {
+      "I_FC_2q_depth": 50.0,
+      "I_FC_nominal": 318.5,
+      "I_FC_unseen": 305.5,
+      "delta_U_1q": 583.0,
+      "delta_U_unseen": -189.75,
+      "suite1_diag_blk_circuits": "0/8"
+    },
+    "major1b_selective_flush_crossover": {
+      "grid2x4_crossover_L_diag_vs_anchor": 2,
+      "grid2x4_crossover_L_diag_vs_pure": 2,
+      "line8_crossover_L_diag_vs_anchor": 16,
+      "line8_crossover_L_diag_vs_pure": 2,
+      "suite2_summary": {
+        "HS_LiH_6q_m61": {
+          "diag_pct": 21.31,
+          "off_anch_cx": 159,
+          "off_anch_mk": 587,
+          "off_pure_cx": 159,
+          "off_pure_mk": 587,
+          "off_pure_term_cx": 30,
+          "on_cx": 159,
+          "on_mk": 654,
+          "on_term_cx": 27
+        },
+        "LABS_10q_m80": {
+          "diag_pct": 87.5,
+          "off_anch_cx": 427,
+          "off_anch_mk": 1162,
+          "off_pure_cx": 427,
+          "off_pure_mk": 1162,
+          "off_pure_term_cx": 35,
+          "on_cx": 472,
+          "on_mk": 1196,
+          "on_term_cx": 0
+        },
+        "MaxCut_conn10_m22": {
+          "diag_pct": 54.55,
+          "off_anch_cx": 78,
+          "off_anch_mk": 206,
+          "off_pure_cx": 148,
+          "off_pure_mk": 300,
+          "off_pure_term_cx": 61,
+          "on_cx": 74,
+          "on_mk": 167,
+          "on_term_cx": 0
+        },
+        "MaxCut_reg15_m45": {
+          "diag_pct": 66.67,
+          "off_anch_cx": 206,
+          "off_anch_mk": 601,
+          "off_pure_cx": 242,
+          "off_pure_mk": 627,
+          "off_pure_term_cx": 40,
+          "on_cx": 149,
+          "on_mk": 391,
+          "on_term_cx": 0
+        },
+        "UCCSD_e4_o8_8q_m120": {
+          "diag_pct": 0.0,
+          "off_anch_cx": 336,
+          "off_anch_mk": 1205,
+          "off_pure_cx": 336,
+          "off_pure_mk": 1205,
+          "off_pure_term_cx": 48,
+          "on_cx": 333,
+          "on_mk": 1231,
+          "on_term_cx": 53
+        }
+      }
+    },
+    "major3_holm_and_n3": {
+      "cfr_vs_reset_holm2": 0.026855,
+      "cfr_vs_reset_holm7": 0.053711,
+      "cfv_vs_tket_holm2": 0.00293,
+      "cfv_vs_tket_holm7": 0.005859,
+      "table11_n3_min_wilcoxon_p": 0.25
+    },
+    "major4_lih_29term": {
+      "arm_O_and_se": {
+        "calframe_r": "+0.2305 +/- 0.0691 (|dO|=0.1396, MAE=0.0483)",
+        "calframe_v_open": "+0.2397 +/- 0.0740 (|dO|=0.1489, MAE=0.0510)",
+        "sr_eqcpu": "-0.1916 +/- 0.0704 (|dO|=0.2825, MAE=0.0773)",
+        "tket_gps": "-0.0967 +/- 0.0740 (|dO|=0.1875, MAE=0.0681)"
+      },
+      "exact_O": 0.090825,
+      "ideal_2048shot_se": 0.071861
+    },
+    "major5_shared_placement": {
+      "aer_fh_from_shared_placement": -0.015578,
+      "aer_fh_from_synthesis_at_shared_placement": 0.089098,
+      "aer_fh_placement_share_pct": -21.19,
+      "aer_fh_synthesis_share_pct": 121.19,
+      "aer_fh_total_gain": 0.07352,
+      "cz_from_shared_placement": -70,
+      "cz_from_synthesis_at_shared_placement": 483,
+      "cz_placement_share_pct": -16.95,
+      "cz_synthesis_share_pct": 116.95,
+      "cz_total_reduction": 413
+    }
+  },
+  "ibm_network_calls": 0,
+  "qpu_jobs_submitted": 0
+}
